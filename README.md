@@ -1,5 +1,3 @@
-# gregory-paternoster.github.io
-AI Product Owner and Digital Transformation portfolio showcasing my experience in AI governance, Copilot adoption, digital product delivery, automation, team leadership and vibe coding. Selected projects, achievements and capabilities at the intersection of business, technology and AI.
 # Gregory Paternoster | AI Product Owner & Digital Leader
 
 Welcome to my professional portfolio. I connect business needs, users, technology and governance to turn digital and AI opportunities into practical outcomes.
